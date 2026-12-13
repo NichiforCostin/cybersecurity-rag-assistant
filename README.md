@@ -1,6 +1,6 @@
 # Cybersecurity Research Assistant (RAG)
 
-Mid-term project for CSML2 Generative AI. A Retrieval-Augmented Generation system that answers
+A Retrieval-Augmented Generation system that answers
 questions about 24 cybersecurity papers (adversarial ML, malware detection, intrusion detection,
 LLM security, hardware attacks) and cites the **file, page and chunk** behind every answer.
 
