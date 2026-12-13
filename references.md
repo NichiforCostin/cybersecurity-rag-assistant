@@ -10,11 +10,11 @@ IEEE style. All papers are open access on arXiv; the PDFs are in `data/papers/` 
 
 [4] K. Grosse, N. Papernot, P. Manoharan, M. Backes, and P. McDaniel, "Adversarial Perturbations Against Deep Neural Networks for Malware Classification," arXiv:1606.04435, 2016. https://arxiv.org/abs/1606.04435
 
-[5] N. Carlini, and D. Wagner, "Towards Evaluating the Robustness of Neural Networks," arXiv:1608.04644, 2016. https://arxiv.org/abs/1608.04644
+[5] N. Carlini and D. Wagner, "Towards Evaluating the Robustness of Neural Networks," arXiv:1608.04644, 2016. https://arxiv.org/abs/1608.04644
 
 [6] R. Shokri, M. Stronati, C. Song, and V. Shmatikov, "Membership Inference Attacks against Machine Learning Models," in *IEEE Symposium on Security and Privacy (S&P), 2017*. arXiv:1610.05820, 2016. https://arxiv.org/abs/1610.05820
 
-[7] W. Hu, and Y. Tan, "Generating Adversarial Malware Examples for Black-Box Attacks Based on GAN," arXiv:1702.05983, 2017. https://arxiv.org/abs/1702.05983
+[7] W. Hu and Y. Tan, "Generating Adversarial Malware Examples for Black-Box Attacks Based on GAN," arXiv:1702.05983, 2017. https://arxiv.org/abs/1702.05983
 
 [8] A. Madry, A. Makelov, L. Schmidt, D. Tsipras, and A. Vladu, "Towards Deep Learning Models Resistant to Adversarial Attacks," in *International Conference on Learning Representations (ICLR), 2018*. arXiv:1706.06083, 2017. https://arxiv.org/abs/1706.06083
 
@@ -28,13 +28,13 @@ IEEE style. All papers are open access on arXiv; the PDFs are in `data/papers/` 
 
 [13] Y. Mirsky, T. Doitshman, Y. Elovici, and A. Shabtai, "Kitsune: An Ensemble of Autoencoders for Online Network Intrusion Detection," in *Network and Distributed System Security Symposium (NDSS), 2018*. arXiv:1802.09089, 2018. https://arxiv.org/abs/1802.09089
 
-[14] H. S. Anderson, and P. Roth, "EMBER: An Open Dataset for Training Static PE Malware Machine Learning Models," arXiv:1804.04637, 2018. https://arxiv.org/abs/1804.04637
+[14] H. S. Anderson and P. Roth, "EMBER: An Open Dataset for Training Static PE Malware Machine Learning Models," arXiv:1804.04637, 2018. https://arxiv.org/abs/1804.04637
 
 [15] N. Carlini et al., "Extracting Training Data from Large Language Models," arXiv:2012.07805, 2020. https://arxiv.org/abs/2012.07805
 
 [16] H. Pearce, B. Ahmad, B. Tan, B. Dolan-Gavitt, and R. Karri, "Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions," in *IEEE Symposium on Security and Privacy (S&P), 2022*. arXiv:2108.09293, 2021. https://arxiv.org/abs/2108.09293
 
-[17] J. He, and M. Vechev, "Large Language Models for Code: Security Hardening and Adversarial Testing," in *ACM Conference on Computer and Communications Security (CCS), 2023*. arXiv:2302.05319, 2023. https://arxiv.org/abs/2302.05319
+[17] J. He and M. Vechev, "Large Language Models for Code: Security Hardening and Adversarial Testing," in *ACM Conference on Computer and Communications Security (CCS), 2023*. arXiv:2302.05319, 2023. https://arxiv.org/abs/2302.05319
 
 [18] K. Greshake, S. Abdelnabi, S. Mishra, C. Endres, T. Holz, and M. Fritz, "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection," arXiv:2302.12173, 2023. https://arxiv.org/abs/2302.12173
 
