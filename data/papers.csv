@@ -1,0 +1,25 @@
+arxiv_id,year,title,topic
+1312.6199,2013,Intriguing properties of neural networks,Adversarial ML
+1412.6572,2014,Explaining and Harnessing Adversarial Examples,Adversarial ML
+1602.02697,2016,Practical Black-Box Attacks against Machine Learning,Adversarial ML
+1606.04435,2016,Adversarial Perturbations Against Deep Neural Networks for Malware Classification,Malware
+1608.04644,2016,Towards Evaluating the Robustness of Neural Networks,Adversarial ML
+1610.05820,2016,Membership Inference Attacks against Machine Learning Models,Privacy
+1702.05983,2017,Generating Adversarial Malware Examples for Black-Box Attacks Based on GAN,Malware
+1706.06083,2017,Towards Deep Learning Models Resistant to Adversarial Attacks,Adversarial ML
+1708.06733,2017,BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain,Backdoors
+1710.09435,2017,Malware Detection by Eating a Whole EXE,Malware
+1801.01203,2018,Spectre Attacks: Exploiting Speculative Execution,Hardware security
+1801.01207,2018,Meltdown,Hardware security
+1802.09089,2018,Kitsune: An Ensemble of Autoencoders for Online Network Intrusion Detection,Intrusion detection
+1804.04637,2018,EMBER: An Open Dataset for Training Static PE Malware Machine Learning Models,Malware
+2012.07805,2020,Extracting Training Data from Large Language Models,Privacy
+2108.09293,2021,Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions,Secure code generation
+2302.05319,2023,Large Language Models for Code: Security Hardening and Adversarial Testing,Secure code generation
+2302.12173,2023,Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection,LLM security
+2306.05499,2023,Prompt Injection attack against LLM-integrated Applications,LLM security
+2307.15043,2023,Universal and Transferable Adversarial Attacks on Aligned Language Models,LLM security
+2308.03825,2023,"""Do Anything Now"": Characterizing and Evaluating In-The-Wild Jailbreak Prompts on Large Language Models",LLM security
+2308.06782,2023,PentestGPT: An LLM-empowered Automatic Penetration Testing Tool,LLMs for offensive security
+2312.04724,2023,Purple Llama CyberSecEval: A Secure Coding Benchmark for Language Models,Secure code generation
+2402.06664,2024,LLM Agents can Autonomously Hack Websites,LLMs for offensive security

@@ -1,0 +1,15 @@
+langchain>=1.0
+langchain-community>=0.4
+langchain-text-splitters>=1.0
+langchain-chroma>=1.0
+langchain-huggingface>=1.0
+langchain-ollama>=1.0
+chromadb>=1.0
+sentence-transformers>=5.0
+pypdf>=5.0
+rank_bm25>=0.2.2
+streamlit>=1.40
+pandas>=2.2
+tabulate>=0.9
+jupyter
+matplotlib
